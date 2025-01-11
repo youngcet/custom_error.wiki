@@ -1,5 +1,3 @@
-## Java Library Version
-
 In addition to the Flutter package, the `custom_error` library is also available as a Java library for use in Java-based applications.
 
 ### Gradle Dependency
